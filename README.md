@@ -8,7 +8,7 @@
 
 <p align="center">
   I'm a computer science student from Northern Virginia<br>
-  I mostly work with fullstack web/software and graphics programming :3
+  I mostly work with fullstack web/software and games programming :3
 </p>
 
 ##
